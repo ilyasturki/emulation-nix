@@ -7,20 +7,20 @@
 
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "atmosphere";
-  version = "1.12.1";
+  version = "1.12.3";
 
   # The asset name carries the bundled hbl and hbmenu versions and a commit
   # abbreviation, none of which follow from the release tag.
-  asset = "atmosphere-1.12.1-master-6b0c077b4+hbl-2.4.5+hbmenu-3.6.1.zip";
+  asset = "atmosphere-1.12.3-master-5a18bc2f0+hbl-2.4.5+hbmenu-3.6.1.zip";
 
   src = fetchurl {
     url = "https://github.com/Atmosphere-NX/Atmosphere/releases/download/${finalAttrs.version}/${finalAttrs.asset}";
-    hash = "sha256-9CFhs7zhFELqSH64SBEBPPDlulcaeWQyPiBpkLNBopc=";
+    hash = "sha256-FiDvvkSsilVERX+/33f0rtsV/CTxG4iTrQwW3FrVIUY=";
   };
 
   fusee = fetchurl {
     url = "https://github.com/Atmosphere-NX/Atmosphere/releases/download/${finalAttrs.version}/fusee.bin";
-    hash = "sha256-ZVkBfk31rEGM4J+zR8MtBxZJ+LbT1LrJqHRQX8i+0b0=";
+    hash = "sha256-25hQWqE+U/hNteMvHFvm/hQXKsJgTyqIEC2mhc9WX3o=";
   };
 
   nativeBuildInputs = [ unzip ];

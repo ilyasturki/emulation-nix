@@ -43,8 +43,8 @@ let
   pcsx2_patches = fetchFromGitHub {
     owner = "PCSX2";
     repo = "pcsx2_patches";
-    rev = "b919d7fb5849feeb30b2da07d02f6dc662f28ba5";
-    hash = "sha256-62R4Mru39z8oNv2s6+WIRpE19k1OYueJlrfWPuffJlU=";
+    rev = "835dc05900b9d2360eaccda5f7d75e94ed1241a3";
+    hash = "sha256-h39jsmzFT+GlL31vzkO5JzV8xIJsAuYYzZ6PFQtklD8=";
   };
 
   inherit (qt6)

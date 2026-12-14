@@ -22,13 +22,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "panda3ds";
-  version = "0.9-unstable-2026-10-04";
+  version = "0.9-unstable-2026-12-11";
 
   src = fetchFromGitHub {
     owner = "wheremyfoodat";
     repo = "Panda3DS";
-    rev = "92e53d26b898eb89d865f8407460900a88e7c0fa";
-    hash = "sha256-N7HmIVY5DSZ23YDthTzLDWbmPXnqx/qM5on8FHh8ONk=";
+    rev = "0e9550ec072e9236edb883349f97b96d60a24822";
+    hash = "sha256-MP7sfIxXp0+os3z82gbS9y7u0AxAKmO0FWywAn8+VGY=";
     # 27 submodules, and third_party/discord-rpc is the only one whose CMake
     # fetches anything at configure time; postPatch takes that out of play.
     fetchSubmodules = true;
